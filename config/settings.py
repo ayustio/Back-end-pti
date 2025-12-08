@@ -4,7 +4,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 SECRET_KEY = 'django-insecure-s_seibje*ezxf2(_&j3d!d(!(o%rmqr!61n9c9k3ph0g=_peno'
 
-DEBUG = False
+DEBUG = True
 
 ALLOWED_HOSTS = ['*']   # penting supaya Flutter bisa akses API
 

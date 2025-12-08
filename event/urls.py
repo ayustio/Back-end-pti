@@ -14,4 +14,6 @@ urlpatterns = [
 
     # endpoint event detail + update + delete
     path('<int:pk>/', views.EventRetrieveUpdateDeleteView.as_view(), name='event-detail'),
+
+    
 ]
